@@ -1,6 +1,6 @@
 # Workspace Channel Buttons
 
-[![licence: MIT](https://img.shields.io/badge/licence-MIT-yellow.svg)](#licence)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 English | [中文](README.zh.md)
 
@@ -131,4 +131,4 @@ selectors are identical to the theme edition.
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE).
+MITNC-1.0 — see [LICENSE](LICENSE).
