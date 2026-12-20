@@ -1,6 +1,6 @@
 # 工作区旁按钮
 
-[![许可: MIT](https://img.shields.io/badge/licence-MIT-yellow.svg)](#许可)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 [English](README.md) | 中文
 
@@ -113,4 +113,4 @@ node test/render.mjs                 # 真浏览器：隔离 profile + 本包 + 
 
 ## 许可
 
-MIT — 见 [LICENSE](LICENSE)。
+MITNC-1.0 — 见 [LICENSE](LICENSE)。
